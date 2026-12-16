@@ -3,3 +3,7 @@ temp_answer
 /cpu
 /cpu_answer
 __pycache__/
+cpu.exe
+pretty.py
+REPORT.md
+Y86-64模拟器报告.pptx
